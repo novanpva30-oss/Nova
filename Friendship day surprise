@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Friendship Day 💜 | BTS Edition</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #e0c3fc, #8ec5fc);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #222;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3em;
+      color: #fff;
+      text-shadow: 2px 2px 8px #00000077;
+    }
+    p {
+      font-size: 1.2em;
+      margin: 20px 0;
+    }
+    .heart {
+      font-size: 2em;
+      color: #b713a8;
+    }
+    button {
+      padding: 12px 24px;
+      background-color: #a64ac9;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1em;
+      cursor: pointer;
+      margin-top: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    #message {
+      display: none;
+      font-weight: bold;
+      font-size: 1.6em;
+      color: #4b0082;
+      margin-top: 30px;
+    }
+    .confetti {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+    .confetti-piece {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: violet;
+      opacity: 0.7;
+      animation: fall 5s infinite;
+    }
+    @keyframes fall {
+      0% {transform: translateY(-100%);} 
+      100% {transform: translateY(100vh);}
+    }
+    .bts-image {
+      width: 200px;
+      border-radius: 20px;
+      margin: 20px auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="confetti" id="confetti"></div>  <h1>💜 Happy Friendship Day 💜</h1>
+  <p>From ARMY to ARMY — in the name of BTS friendship!</p>
+  <p>"The seven stars who taught us the meaning of forever."</p>  <img src="https://i.pinimg.com/originals/15/e5/6e/15e56e8c6e7310b3f1b01662e7995025.jpg" alt="BTS Group" class="bts-image">  <div class="heart">💜💜💜</div><button onclick="showMessage()">Tap for BTS love!</button>
+
+  <p id="message">“You're my best friend for the rest of my life” – V & Jimin 🎶</p>  <audio autoplay loop>
+    <source src="https://vgmsite.com/soundtracks/bts-friends/vhhyoiltdp/07.%20Friends.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+
+    // Add confetti pieces dynamically
+    const confettiContainer = document.getElementById('confetti');
+    for (let i = 0; i < 100; i++) {
+      const confetti = document.createElement('div');
+      confetti.classList.add('confetti-piece');
+      confetti.style.left = Math.random() * 100 + 'vw';
+      confetti.style.animationDelay = Math.random() * 5 + 's';
+      confettiContainer.appendChild(confetti);
+    }
+  </script></body>
+</html>
